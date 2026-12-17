@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480">
+<rect width="640" height="480" fill="#D4E6E1"/>
+<path d="M380 470c30-4 60-4 90 0M420 400c30-4 60-4 90 0M470 320c30-4 60-4 90 0M500 240c30-4 60-4 90 0M540 160c30-4 60-4 90 0M560 80c30-4 50-4 70 0" stroke="#B5D3CC" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M0 0H505L478 52 452 112 428 160 404 214 384 252 362 300 338 348 312 392 288 436 268 480H0z" fill="#EFE6D4"/>
+<path d="M505 0L478 52 452 112 428 160 404 214 384 252 362 300 338 348 312 392 288 436 268 480" stroke="#F8F2E6" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M505 0L478 52 452 112 428 160 404 214 384 252 362 300 338 348 312 392 288 436 268 480" stroke="#C9B48E" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
+<g fill="#2F7F78" opacity="0.35">
+<ellipse cx="412" cy="262" rx="10" ry="4"/><ellipse cx="428" cy="246" rx="8" ry="3"/><ellipse cx="404" cy="282" rx="7" ry="3"/><ellipse cx="440" cy="226" rx="9" ry="3"/>
+<ellipse cx="500" cy="60" rx="9" ry="3"/><ellipse cx="514" cy="42" rx="7" ry="3"/>
+</g>
+<path d="M60 380c40-10 70 10 110 0M40 220c40-10 70 10 110 0M120 100c40-10 70 10 110 0" stroke="#DCD0B6" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M470 0L446 50 420 108 396 158 372 212 352 250 330 298 306 346 280 390 256 434 236 480" stroke="#FFFFFF" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M470 0L446 50 420 108 396 158 372 212 352 250 330 298 306 346 280 390 256 434 236 480" stroke="#C7A257" stroke-width="2" stroke-dasharray="6 5" fill="none" stroke-linejoin="round"/>
+<rect x="318" y="300" width="44" height="18" rx="3" fill="#C7A257"/>
+<text x="340" y="313" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">AL-101</text>
+<g font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#3D4A42">
+<circle cx="461" cy="62" r="4.5" fill="#3D4A42"/><text x="450" y="66" text-anchor="end">Maragogi</text>
+<circle cx="434" cy="128" r="4.5" fill="#3D4A42"/><text x="423" y="132" text-anchor="end">Japaratinga</text>
+<circle cx="406" cy="186" r="4.5" fill="#3D4A42"/><text x="395" y="190" text-anchor="end">Porto de Pedras</text>
+<circle cx="322" cy="356" r="4.5" fill="#3D4A42"/><text x="311" y="360" text-anchor="end">Passo de Camaragibe</text>
+<circle cx="296" cy="406" r="4.5" fill="#3D4A42"/><text x="285" y="410" text-anchor="end">Barra de Santo Antônio</text>
+<circle cx="268" cy="458" r="6" fill="#1F3B2D"/><text x="256" y="463" text-anchor="end" font-size="15" font-weight="700" fill="#1F3B2D">Maceió</text>
+</g>
+<circle cx="376" cy="262" r="5" fill="#1F3B2D"/>
+<text x="364" y="266" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1F3B2D" text-anchor="end">São Miguel dos Milagres</text>
+<ellipse cx="382" cy="252" rx="10" ry="3.5" fill="#1F3B2D" opacity="0.25"/>
+<path d="M382 250c-12-14-18-22-18-32a18 18 0 0 1 36 0c0 10-6 18-18 32z" fill="#1F3B2D"/>
+<circle cx="382" cy="218" r="7" fill="#D4AF5A"/>
+<rect x="402" y="200" width="150" height="30" rx="4" fill="#1F3B2D"/>
+<text x="477" y="220" font-family="Georgia, serif" font-size="13" fill="#FFFFFF" text-anchor="middle" letter-spacing="1">MARÉ DOURADA</text>
+<text x="462" y="290" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#2F6B64" font-style="italic">piscinas naturais</text>
+<text x="560" y="380" font-family="Georgia, serif" font-size="18" fill="#7FAFA7" font-style="italic" text-anchor="middle">Oceano</text>
+<text x="560" y="402" font-family="Georgia, serif" font-size="18" fill="#7FAFA7" font-style="italic" text-anchor="middle">Atlântico</text>
+<g transform="translate(590 46)">
+<circle r="20" fill="#FFFFFF" opacity="0.7"/>
+<path d="M0 -15L6 4 0 0 -6 4z" fill="#1F3B2D"/>
+<text y="16" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#1F3B2D" text-anchor="middle">N</text>
+</g>
+<text x="20" y="28" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#8A6D2B" letter-spacing="2">LITORAL NORTE · ALAGOAS</text>
+<text x="20" y="468" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#6B756E">Mapa ilustrativo · fora de escala</text>
+</svg>

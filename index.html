@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pousada Maré Dourada · São Miguel dos Milagres, Alagoas</title>
+<meta name="description" content="Landing page demonstrativa de pousada à beira-mar em São Miguel dos Milagres, Alagoas. Desenvolvido por EVLux Digital.">
+<meta name="theme-color" content="#1F3B2D">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FAF7F2}
+a{color:#1F3B2D}a:hover{color:#0F2418}
+h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:500}
+@keyframes mdFade{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes mdZoom{from{transform:scale(1.08)}to{transform:scale(1)}}
+.md-zoom{animation:mdZoom 14s ease-out both}
+.md-in{animation:mdFade 1.1s ease-out both}
+.md-d1{animation-delay:.4s}.md-d2{animation-delay:.8s}.md-d3{animation-delay:1.2s}
+@supports (animation-timeline: view()){.md-rv{animation:mdFade linear both;animation-timeline:view();animation-range:entry 0% cover 25%}}
+.md-g{overflow:hidden}.md-g>*{transition:transform .7s ease}.md-g:hover>*{transform:scale(1.05)}
+.md-card{transition:transform .3s ease,box-shadow .3s ease}.md-card:hover{transform:translateY(-4px);box-shadow:0 16px 32px rgba(31,59,45,.12)}
+@media (max-width:720px){.md-zoom{animation-duration:6s}.md-g:hover>*{transform:none}}
+@keyframes mdPing{0%{transform:scale(1);opacity:.5}80%,100%{transform:scale(1.75);opacity:0}}
+.md-wa-ping{animation:mdPing 2.6s ease-out infinite}
+.md-wa{transition:transform .25s ease,box-shadow .25s ease}.md-wa:hover{transform:translateY(-3px);box-shadow:0 18px 34px rgba(14,28,20,.35)!important;color:#FFFFFF}
+@media (max-width:720px){.md-wa-label{display:none!important}.md-wa{padding:6px!important;right:16px!important;bottom:16px!important}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+<style>
+html{scroll-behavior:smooth}
+#md-modal:not([hidden]){display:flex}
+@media (max-width:720px){
+.md-navlinks a:not(:last-child){display:none}
+#md-nav nav{padding:14px 18px!important;flex-wrap:nowrap!important}
+#md-nav nav>a:first-child{font-size:17px!important;letter-spacing:.14em!important}
+.md-gallery{grid-template-columns:repeat(2,minmax(0,1fr))!important;grid-auto-rows:160px!important}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div style="font-family: 'DM Sans', sans-serif; color: #1E2B24; background: #FAF7F2; width: 100%; position: relative">
+
+<div id="md-progress" aria-hidden="true" style="position: fixed; top: 0; left: 0; height: 3px; width: 0%; background: #D4AF5A; z-index: 60"></div>
+
+<header id="md-nav" style="position: fixed; top: 0; left: 0; right: 0; z-index: 50; background: transparent; transition: background .4s ease">
+<nav style="max-width: 1280px; margin: 0 auto; padding: 18px 28px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="#inicio" style="color: #FFFFFF; text-decoration: none; display: flex; align-items: center; gap: 10px; font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 22px; letter-spacing: 0.22em">
+<svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="11" r="5.5" fill="#D4AF5A"></circle><path d="M2 19c3.6-2.6 7.4-2.6 11 0s7.4 2.6 11 0" stroke="#FFFFFF" stroke-width="1.8" fill="none" stroke-linecap="round"></path></svg>
+MARÉ DOURADA</a>
+<div class="md-navlinks" style="display: flex; flex-wrap: wrap; align-items: center; gap: 26px; font-size: 14px; font-weight: 500">
+<a href="#acomodacoes" style="color: #FFFFFF; text-decoration: none">Acomodações</a>
+<a href="#experiencias" style="color: #FFFFFF; text-decoration: none">Experiências</a>
+<a href="#destino" style="color: #FFFFFF; text-decoration: none">O destino</a>
+<a href="#tarifas" style="color: #FFFFFF; text-decoration: none">Tarifas</a>
+<a href="https://wa.me/?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20disponibilidade%20na%20Pousada%20Mar%C3%A9%20Dourada." target="_blank" rel="noopener" style="background: #D4AF5A; color: #14261B; text-decoration: none; padding: 12px 22px; border-radius: 3px; font-weight: 600; letter-spacing: 0.06em">Reservar</a>
+</div>
+</nav>
+</header>
+
+<section id="inicio" style="position: relative; height: clamp(600px, 100svh, 920px); overflow: hidden; background: #1F3B2D; display: flex; align-items: flex-end">
+<div class="md-zoom" style="position: absolute; inset: 0">
+<img src="assets/images/hero-jardim.jpg" alt="Pousada com varandas de madeira e redes, jardim tropical, coqueiros e o mar ao fundo" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 45%">
+</div>
+<div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(14,28,20,0.45) 0%, rgba(14,28,20,0) 30%, rgba(14,28,20,0.72) 100%)"></div>
+<div style="position: relative; max-width: 1280px; width: 100%; margin: 0 auto; padding: 0 28px 96px; box-sizing: border-box; color: #FFFFFF; display: flex; flex-direction: column; gap: 20px">
+<p class="md-in" style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.28em; color: #E9D29A">SÃO MIGUEL DOS MILAGRES · ALAGOAS</p>
+<h1 class="md-in md-d1" style="margin: 0; font-size: clamp(44px, 6vw, 84px); line-height: 1.02; max-width: 820px">O paraíso tem um lugar reservado para você.</h1>
+<p class="md-in md-d2" style="margin: 0; font-size: 19px; line-height: 1.6; max-width: 560px; color: #E8EFEA">Descubra o encanto de uma hospedagem à beira-mar, onde a natureza, o conforto e a tranquilidade se encontram.</p>
+<div class="md-in md-d3" style="display: flex; flex-wrap: wrap; gap: 14px; padding-top: 8px">
+<a href="#identidade" style="background: #D4AF5A; color: #14261B; text-decoration: none; padding: 17px 30px; border-radius: 3px; font-weight: 600; font-size: 14px; letter-spacing: 0.14em">DESCUBRA A MARÉ DOURADA</a>
+</div>
+</div>
+<a href="#identidade" style="position: absolute; left: 50%; bottom: 26px; transform: translateX(-50%); color: #FFFFFF; text-decoration: none; font-size: 13px; letter-spacing: 0.08em; display: flex; align-items: center; gap: 8px">Role para descobrir
+<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"></path></svg></a>
+</section>
+
+<section id="identidade" style="max-width: 1280px; margin: 0 auto; padding: 120px 28px; display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 72px; align-items: center">
+<div class="md-rv" style="display: flex; flex-direction: column; gap: 22px">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.28em; color: #8A6D2B">O REFÚGIO</p>
+<h2 style="margin: 0; font-size: clamp(38px, 4vw, 56px); line-height: 1.05; color: #1F3B2D">Um refúgio entre o verde e o azul.</h2>
+<div aria-hidden="true" style="width: 56px; height: 2px; background: #D4AF5A"></div>
+<p style="margin: 0; font-size: 17px; line-height: 1.75; color: #45524A">Inspirada na beleza natural de São Miguel dos Milagres, a Pousada Maré Dourada nasceu para proporcionar momentos de tranquilidade em um cenário onde o mar encontra a natureza.</p>
+<p style="margin: 0; font-size: 17px; line-height: 1.75; color: #45524A">Cada detalhe foi pensado para oferecer acolhimento, conforto e uma experiência inesquecível à beira-mar.</p>
+<p style="margin: 8px 0 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 30px; color: #8A6D2B">Maré Dourada</p>
+</div>
+<div class="md-g md-rv" style="border-radius: 4px">
+<img loading="lazy" decoding="async" src="assets/images/fachada.jpg" alt="Fachada da pousada com telhado colonial, varandas de madeira com redes e placa Maré Dourada" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 40% center">
+</div>
+</section>
+
+<section style="background: #EADFCB">
+<div style="max-width: 1280px; margin: 0 auto; padding: 120px 28px; display: flex; flex-direction: column; gap: 56px">
+<div class="md-rv" style="display: flex; flex-direction: column; gap: 14px; align-items: center; text-align: center">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.28em; color: #8A6D2B">ARQUITETURA E DETALHES</p>
+<h2 style="margin: 0; font-size: clamp(38px, 4vw, 56px); line-height: 1.05; color: #1F3B2D">A beleza está em cada detalhe.</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 32px">
+<figure class="md-rv" style="margin: 0; display: flex; flex-direction: column; gap: 16px">
+<div class="md-g" style="border-radius: 4px"><img loading="lazy" decoding="async" src="assets/images/detalhe-entrada.jpg" alt="Porta de madeira de demolição abrindo para a recepção com vista para o mar" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: 30% center"></div>
+<figcaption style="display: flex; flex-direction: column; gap: 6px"><span style="font-size: 12px; font-weight: 600; letter-spacing: 0.22em; color: #8A6D2B">ARQUITETURA</span><span style="font-size: 15px; line-height: 1.55; color: #45524A">Madeira, fibras naturais e materiais orgânicos.</span></figcaption>
+</figure>
+<figure class="md-rv" style="margin: 0; display: flex; flex-direction: column; gap: 16px">
+<div class="md-g" style="border-radius: 4px"><img loading="lazy" decoding="async" src="assets/images/detalhe-jardim.jpg" alt="Jardim tropical com caminho de pedras até a praia, visto da varanda" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: 20% center"></div>
+<figcaption style="display: flex; flex-direction: column; gap: 6px"><span style="font-size: 12px; font-weight: 600; letter-spacing: 0.22em; color: #8A6D2B">NATUREZA</span><span style="font-size: 15px; line-height: 1.55; color: #45524A">Palmeiras, jardins e paisagismo tropical.</span></figcaption>
+</figure>
+<figure class="md-rv" style="margin: 0; display: flex; flex-direction: column; gap: 16px">
+<div class="md-g" style="border-radius: 4px"><img loading="lazy" decoding="async" src="assets/images/detalhe-recepcao.jpg" alt="Recepção com balcão de madeira e palhinha, luminárias de fibra e porta aberta para a praia" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: 35% center"></div>
+<figcaption style="display: flex; flex-direction: column; gap: 6px"><span style="font-size: 12px; font-weight: 600; letter-spacing: 0.22em; color: #8A6D2B">ACONCHEGO</span><span style="font-size: 15px; line-height: 1.55; color: #45524A">Iluminação quente, tecidos naturais e decoração artesanal.</span></figcaption>
+</figure>
+</div>
+</div>
+</section>
+
+<section id="acomodacoes" style="max-width: 1280px; margin: 0 auto; padding: 120px 28px; display: flex; flex-direction: column; gap: 48px">
+<div class="md-rv" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 20px">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.28em; color: #8A6D2B">ACOMODAÇÕES</p>
+<h2 style="margin: 0; font-size: clamp(38px, 4vw, 56px); line-height: 1.05; color: #1F3B2D">Encontre o seu refúgio.</h2>
+</div>
+<p style="margin: 0; font-size: 14px; color: #5C675F; max-width: 340px">Todos os preços são ilustrativos e não correspondem a tarifas reais.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px">
+<article class="md-card md-rv" style="background: #FFFFFF; border: 1px solid #E6DDCC; border-radius: 4px; overflow: hidden; display: flex; flex-direction: column">
+<div class="md-g"><img loading="lazy" decoding="async" src="assets/images/suite-standard.jpg" alt="Suíte com cama de casal de madeira rústica, luminárias de fibra e janela para o jardim" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover"></div>
+<div style="padding: 24px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<h3 style="margin: 0; font-size: 28px; color: #1F3B2D">Suíte Standard</h3>
+<p style="margin: 0; font-size: 15px; color: #45524A">Conforto e simplicidade elegante.</p>
+<p style="margin: 0; font-size: 13px; color: #5C675F">Até 2 hóspedes · Ar-condicionado · Wi-Fi</p>
+<p style="margin: 6px 0 0; font-size: 14px; color: #5C675F">a partir de <strong style="font-size: 24px; color: #1E2B24; font-weight: 600">R$ 220</strong> /diária</p>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; padding-top: 12px">
+<a href="https://wa.me/?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20disponibilidade%20na%20Pousada%20Mar%C3%A9%20Dourada%20%E2%80%94%20Su%C3%ADte%20Standard." target="_blank" rel="noopener" style="background: #1F3B2D; color: #FFFFFF; text-decoration: none; padding: 13px 16px; border-radius: 3px; font-size: 13px; font-weight: 600">Consultar disponibilidade</a>
+<button type="button" data-suite="standard" style="background: none; border: 1px solid #1F3B2D; color: #1F3B2D; padding: 12px 14px; border-radius: 3px; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer">Detalhes</button>
+</div>
+</div>
+</article>
+<article class="md-card md-rv" style="background: #FFFFFF; border: 1px solid #E6DDCC; border-radius: 4px; overflow: hidden; display: flex; flex-direction: column">
+<div class="md-g"><img loading="lazy" decoding="async" src="assets/images/suite-premium.jpg" alt="Suíte com cama king, cama de solteiro e varanda com rede de frente para o mar" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover"></div>
+<div style="padding: 24px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<h3 style="margin: 0; font-size: 28px; color: #1F3B2D">Suíte Premium</h3>
+<p style="margin: 0; font-size: 15px; color: #45524A">Mais espaço e vista privilegiada.</p>
+<p style="margin: 0; font-size: 13px; color: #5C675F">Até 3 hóspedes · Varanda · Frigobar</p>
+<p style="margin: 6px 0 0; font-size: 14px; color: #5C675F">a partir de <strong style="font-size: 24px; color: #1E2B24; font-weight: 600">R$ 320</strong> /diária</p>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; padding-top: 12px">
+<a href="https://wa.me/?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20disponibilidade%20na%20Pousada%20Mar%C3%A9%20Dourada%20%E2%80%94%20Su%C3%ADte%20Premium." target="_blank" rel="noopener" style="background: #1F3B2D; color: #FFFFFF; text-decoration: none; padding: 13px 16px; border-radius: 3px; font-size: 13px; font-weight: 600">Consultar disponibilidade</a>
+<button type="button" data-suite="premium" style="background: none; border: 1px solid #1F3B2D; color: #1F3B2D; padding: 12px 14px; border-radius: 3px; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer">Detalhes</button>
+</div>
+</div>
+</article>
+<article class="md-card md-rv" style="background: #FFFFFF; border: 1px solid #E6DDCC; border-radius: 4px; overflow: hidden; display: flex; flex-direction: column">
+<div class="md-g"><img loading="lazy" decoding="async" src="assets/images/suite-familia.jpg" alt="Suíte família com cama de casal e duas camas de solteiro em dois ambientes, com frigobar" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover"></div>
+<div style="padding: 24px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<h3 style="margin: 0; font-size: 28px; color: #1F3B2D">Suíte Família</h3>
+<p style="margin: 0; font-size: 15px; color: #45524A">Conforto para viajar em família.</p>
+<p style="margin: 0; font-size: 13px; color: #5C675F">Até 4 hóspedes · Dois ambientes · Frigobar</p>
+<p style="margin: 6px 0 0; font-size: 14px; color: #5C675F">a partir de <strong style="font-size: 24px; color: #1E2B24; font-weight: 600">R$ 420</strong> /diária</p>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; padding-top: 12px">
+<a href="https://wa.me/?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20disponibilidade%20na%20Pousada%20Mar%C3%A9%20Dourada%20%E2%80%94%20Su%C3%ADte%20Fam%C3%ADlia." target="_blank" rel="noopener" style="background: #1F3B2D; color: #FFFFFF; text-decoration: none; padding: 13px 16px; border-radius: 3px; font-size: 13px; font-weight: 600">Consultar disponibilidade</a>
+<button type="button" data-suite="familia" style="background: none; border: 1px solid #1F3B2D; color: #1F3B2D; padding: 12px 14px; border-radius: 3px; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer">Detalhes</button>
+</div>
+</div>
+</article>
+<article class="md-card md-rv" style="background: #1F3B2D; color: #FFFFFF; border-radius: 4px; overflow: hidden; display: flex; flex-direction: column">
+<div class="md-g"><img loading="lazy" decoding="async" src="assets/images/suite-vista-mar.jpg" alt="Suíte com cama de casal e mosquiteiro, rede e porta aberta para a varanda com vista para o mar" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover"></div>
+<div style="padding: 24px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<h3 style="margin: 0; font-size: 28px; color: #E9D29A">Suíte Vista Mar</h3>
+<p style="margin: 0; font-size: 15px; color: #E8EFEA">Uma experiência especial a dois.</p>
+<p style="margin: 0; font-size: 13px; color: #CFE0D4">Até 2 hóspedes · Frente para o mar · Banheira</p>
+<p style="margin: 6px 0 0; font-size: 24px; font-weight: 600; color: #FFFFFF">Sob consulta</p>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; padding-top: 12px">
+<a href="https://wa.me/?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20disponibilidade%20na%20Pousada%20Mar%C3%A9%20Dourada%20%E2%80%94%20Su%C3%ADte%20Vista%20Mar." target="_blank" rel="noopener" style="background: #D4AF5A; color: #14261B; text-decoration: none; padding: 13px 16px; border-radius: 3px; font-size: 13px; font-weight: 600">Consultar disponibilidade</a>
+<button type="button" data-suite="vistamar" style="background: none; border: 1px solid #E9D29A; color: #E9D29A; padding: 12px 14px; border-radius: 3px; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer">Detalhes</button>
+</div>
+</div>
+</article>
+</div>
+</section>
+
+<section id="experiencias" style="background: #1F3B2D; color: #FFFFFF">
+<div style="max-width: 1280px; margin: 0 auto; padding: 120px 28px; display: flex; flex-direction: column; gap: 52px">
+<div class="md-rv" style="display: flex; flex-direction: column; gap: 14px; max-width: 640px">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.28em; color: #E9D29A">EXPERIÊNCIAS</p>
+<h2 style="margin: 0; font-size: clamp(38px, 4vw, 56px); line-height: 1.05">Mais que hospedagem, uma viagem para lembrar.</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px">
+<div class="md-rv" style="display: flex; flex-direction: column; gap: 14px">
+<div class="md-g" style="border-radius: 4px"><img loading="lazy" decoding="async" src="assets/images/exp-cafe-da-manha.jpg" alt="Mesa de café da manhã regional com frutas, cuscuz, tapioca e bolos, de frente para o mar" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 40% center"></div>
+<h3 style="margin: 0; font-size: 26px; color: #E9D29A">Sabores regionais</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #CFE0D4">Um despertar com os sabores de Alagoas.</p>
+</div>
+<div class="md-rv" style="display: flex; flex-direction: column; gap: 14px">
+<div class="md-g" style="border-radius: 4px"><img loading="lazy" decoding="async" src="assets/images/exp-redario.jpg" alt="Redário com redes de crochê sob árvores, caminho de madeira até a praia" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 35% center"></div>
+<h3 style="margin: 0; font-size: 26px; color: #E9D29A">Momentos de descanso</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #CFE0D4">Relaxe em um ambiente cercado pela natureza.</p>
+</div>
+<div class="md-rv" style="display: flex; flex-direction: column; gap: 14px">
+<div class="md-g" style="border-radius: 4px"><img loading="lazy" decoding="async" src="assets/images/exp-jantar-a-dois.jpg" alt="Mesa para dois na areia sob pérgola com cortinas, lanternas e luzes, ao anoitecer" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 45% center"></div>
+<h3 style="margin: 0; font-size: 26px; color: #E9D29A">Experiências a dois</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #CFE0D4">Momentos especiais em um cenário inesquecível.</p>
+</div>
+<div class="md-rv" style="display: flex; flex-direction: column; gap: 14px">
+<div class="md-g" style="border-radius: 4px"><img loading="lazy" decoding="async" src="assets/images/exp-litoral.jpg" alt="Jangadas e banhistas nas águas rasas e cristalinas das piscinas naturais" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 30% center"></div>
+<h3 style="margin: 0; font-size: 26px; color: #E9D29A">Descubra o litoral</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #CFE0D4">Explore praias e piscinas naturais da região.</p>
+</div>
+</div>
+<p style="margin: 0; font-size: 13px; color: #A9C2B2">Passeios e atividades na região são sugestões; serviços da pousada conforme disponibilidade.</p>
+</div>
+</section>
+
+<section id="destino" style="max-width: 1280px; margin: 0 auto; padding: 120px 28px; display: flex; flex-direction: column; gap: 52px">
+<div class="md-rv" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 40px; align-items: end">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.28em; color: #8A6D2B">O DESTINO</p>
+<h2 style="margin: 0; font-size: clamp(38px, 4vw, 56px); line-height: 1.05; color: #1F3B2D">Existe um lugar onde o tempo passa mais devagar.</h2>
+</div>
+<div style="display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-size: 17px; line-height: 1.75; color: #45524A">Entre águas cristalinas, coqueiros e paisagens preservadas, São Miguel dos Milagres revela um dos cenários mais encantadores do litoral brasileiro.</p>
+<p style="margin: 0; font-size: 17px; line-height: 1.75; color: #45524A">Aqui, cada amanhecer é um convite para aproveitar a vida com mais tranquilidade.</p>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px">
+<div class="md-g md-rv" style="position: relative; border-radius: 4px; aspect-ratio: 3 / 4">
+<img loading="lazy" decoding="async" src="assets/images/destino-praia-do-toque.jpg" alt="Vista aérea da Praia do Toque, com coqueiral, areia branca e mar azul-turquesa" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 35%">
+<div style="position: absolute; left: 0; right: 0; bottom: 0; padding: 28px 24px; background: rgba(20,38,27,0.78); color: #FFFFFF; transform: none">
+<h3 style="margin: 0 0 6px; font-size: 28px">Praia do Toque</h3>
+<p style="margin: 0; font-size: 14px; line-height: 1.5; color: #E8EFEA">Conhecida pelas águas claras e paisagens de coqueirais.</p>
+</div>
+</div>
+<div class="md-g md-rv" style="position: relative; border-radius: 4px; aspect-ratio: 3 / 4">
+<img loading="lazy" decoding="async" src="assets/images/destino-praia-do-patacho.jpg" alt="Vista aérea da Praia do Patacho, com coqueiros à beira de uma faixa curva de areia clara e mar verde-azulado" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 62% center">
+<div style="position: absolute; left: 0; right: 0; bottom: 0; padding: 28px 24px; background: rgba(20,38,27,0.78); color: #FFFFFF; transform: none">
+<h3 style="margin: 0 0 6px; font-size: 28px">Praia do Patacho</h3>
+<p style="margin: 0; font-size: 14px; line-height: 1.5; color: #E8EFEA">Um cenário paradisíaco de areia clara e mar azul.</p>
+</div>
+</div>
+<div class="md-g md-rv" style="position: relative; border-radius: 4px; aspect-ratio: 3 / 4">
+<img loading="lazy" decoding="async" src="assets/images/destino-piscinas-naturais.jpg" alt="Vista aérea das piscinas naturais, com jangadas coloridas e banhistas na água rasa e transparente" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 60% center">
+<div style="position: absolute; left: 0; right: 0; bottom: 0; padding: 28px 24px; background: rgba(20,38,27,0.78); color: #FFFFFF; transform: none">
+<h3 style="margin: 0 0 6px; font-size: 28px">Piscinas naturais</h3>
+<p style="margin: 0; font-size: 14px; line-height: 1.5; color: #E8EFEA">Passeios marítimos condicionados à maré e às condições locais.</p>
+<p style="margin: 8px 0 0; font-size: 11px; color: #CFE0D4">Foto: Viagens Cine</p>
+</div>
+</div>
+</div>
+</section>
+
+<section style="background: #FAF7F2; padding: 0 28px 120px">
+<div style="max-width: 1280px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+<div class="md-rv" style="display: flex; flex-direction: column; gap: 14px; align-items: center; text-align: center">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.28em; color: #8A6D2B">GALERIA</p>
+<h2 style="margin: 0; font-size: clamp(38px, 4vw, 56px); line-height: 1.05; color: #1F3B2D">Cada detalhe merece ser vivido.</h2>
+</div>
+<div class="md-gallery" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: 220px; gap: 14px">
+<div class="md-g md-rv" style="grid-column: span 2; grid-row: span 2; border-radius: 4px; position: relative"><img loading="lazy" decoding="async" src="assets/images/galeria-piscina.jpg" alt="Piscina com deck de madeira, espreguiçadeiras e guarda-sóis de macramê, com a pousada e o mar ao fundo" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"></div>
+<div class="md-g md-rv" style="border-radius: 4px; position: relative"><img loading="lazy" decoding="async" src="assets/images/galeria-bar.jpg" alt="Bar de praia com cobertura de palha, banquetas e luzes entre coqueiros ao anoitecer" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 60%"></div>
+<div class="md-g md-rv" style="grid-row: span 2; border-radius: 4px; position: relative"><img loading="lazy" decoding="async" src="assets/images/galeria-deck.jpg" alt="Deck de madeira com espreguiçadeira, lanternas e coqueiro diante do pôr do sol na praia" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 25% center"></div>
+<div class="md-g md-rv" style="border-radius: 4px; position: relative"><img loading="lazy" decoding="async" src="assets/images/galeria-sala-de-jogos.jpg" alt="Sala de jogos com mesa de sinuca, pebolim e mesa de jogos, aberta para o jardim e o mar" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 60%"></div>
+</div>
+</div>
+</section>
+
+<section style="background: #EADFCB">
+<div style="max-width: 1280px; margin: 0 auto; padding: 120px 28px; display: flex; flex-direction: column; gap: 48px">
+<div class="md-rv" style="display: flex; flex-direction: column; gap: 14px; align-items: center; text-align: center">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.28em; color: #8A6D2B">DEPOIMENTOS</p>
+<h2 style="margin: 0; font-size: clamp(38px, 4vw, 56px); line-height: 1.05; color: #1F3B2D">Histórias que ficam na memória.</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px">
+<figure class="md-rv" style="margin: 0; background: #FAF7F2; border-radius: 4px; padding: 32px; display: flex; flex-direction: column; gap: 16px">
+<span role="img" aria-label="5 de 5 estrelas" style="color: #8A6D2B; letter-spacing: 0.2em; font-size: 16px">★★★★★</span>
+<blockquote style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 24px; line-height: 1.35; color: #1E2B24">“Um lugar encantador, com uma atmosfera maravilhosa e muito aconchegante.”</blockquote>
+<figcaption style="font-size: 13px; color: #5C675F">Hóspede demonstrativo</figcaption>
+</figure>
+<figure class="md-rv" style="margin: 0; background: #FAF7F2; border-radius: 4px; padding: 32px; display: flex; flex-direction: column; gap: 16px">
+<span role="img" aria-label="5 de 5 estrelas" style="color: #8A6D2B; letter-spacing: 0.2em; font-size: 16px">★★★★★</span>
+<blockquote style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 24px; line-height: 1.35; color: #1E2B24">“Acordar com essa paisagem e aproveitar o mar foi uma experiência incrível.”</blockquote>
+<figcaption style="font-size: 13px; color: #5C675F">Hóspede demonstrativo</figcaption>
+</figure>
+<figure class="md-rv" style="margin: 0; background: #FAF7F2; border-radius: 4px; padding: 32px; display: flex; flex-direction: column; gap: 16px">
+<span role="img" aria-label="5 de 5 estrelas" style="color: #8A6D2B; letter-spacing: 0.2em; font-size: 16px">★★★★★</span>
+<blockquote style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 24px; line-height: 1.35; color: #1E2B24">“Um ambiente perfeito para descansar e aproveitar momentos especiais.”</blockquote>
+<figcaption style="font-size: 13px; color: #5C675F">Hóspede demonstrativo</figcaption>
+</figure>
+</div>
+<p style="margin: 0; text-align: center; font-size: 13px; color: #5C675F">Depoimentos fictícios utilizados exclusivamente na apresentação comercial. Na versão definitiva, avaliações reais do perfil da pousada no Google.</p>
+</div>
+</section>
+
+<section id="tarifas" style="max-width: 1280px; margin: 0 auto; padding: 120px 28px; display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 64px; align-items: start">
+<div class="md-rv" style="display: flex; flex-direction: column; gap: 22px">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.28em; color: #8A6D2B">TARIFAS E CONDIÇÕES</p>
+<h2 style="margin: 0; font-size: clamp(38px, 4vw, 52px); line-height: 1.05; color: #1F3B2D">Encontre a experiência ideal para sua viagem.</h2>
+<div style="overflow-x: auto">
+<table style="width: 100%; border-collapse: collapse; font-size: 16px">
+<thead><tr><th scope="col" style="text-align: left; padding: 12px 0; font-size: 12px; letter-spacing: 0.2em; color: #5C675F; font-weight: 600; border-bottom: 1px solid #D9CDB6">MODALIDADE</th><th scope="col" style="text-align: right; padding: 12px 0; font-size: 12px; letter-spacing: 0.2em; color: #5C675F; font-weight: 600; border-bottom: 1px solid #D9CDB6">VALOR DEMONSTRATIVO</th></tr></thead>
+<tbody>
+<tr><td style="padding: 16px 0; border-bottom: 1px solid #E6DDCC">Diária durante a semana</td><td style="padding: 16px 0; border-bottom: 1px solid #E6DDCC; text-align: right; font-weight: 600">R$ 220</td></tr>
+<tr><td style="padding: 16px 0; border-bottom: 1px solid #E6DDCC">Final de semana</td><td style="padding: 16px 0; border-bottom: 1px solid #E6DDCC; text-align: right; font-weight: 600">R$ 280</td></tr>
+<tr><td style="padding: 16px 0; border-bottom: 1px solid #E6DDCC">Pacote de 3 noites</td><td style="padding: 16px 0; border-bottom: 1px solid #E6DDCC; text-align: right; font-weight: 600">R$ 650</td></tr>
+<tr><td style="padding: 16px 0; border-bottom: 1px solid #E6DDCC">Experiência romântica</td><td style="padding: 16px 0; border-bottom: 1px solid #E6DDCC; text-align: right; font-weight: 600">Sob consulta</td></tr>
+</tbody>
+</table>
+</div>
+<a href="https://wa.me/?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20disponibilidade%20na%20Pousada%20Mar%C3%A9%20Dourada." target="_blank" rel="noopener" style="align-self: flex-start; background: #D4AF5A; color: #14261B; text-decoration: none; padding: 16px 26px; border-radius: 3px; font-weight: 600; font-size: 14px; letter-spacing: 0.08em">CONSULTAR NO WHATSAPP</a>
+</div>
+<div class="md-rv" style="background: #FFFFFF; border: 1px solid #E6DDCC; border-radius: 4px; padding: 32px; display: flex; flex-direction: column; gap: 18px">
+<h3 style="margin: 0; font-size: 28px; color: #1F3B2D">Bom saber</h3>
+<dl style="margin: 0; display: flex; flex-direction: column; gap: 14px; font-size: 15px">
+<div><dt style="font-weight: 600">Check-in e check-out</dt><dd style="margin: 4px 0 0; color: #5C675F">[HORÁRIOS DA POUSADA]</dd></div>
+<div><dt style="font-weight: 600">Café da manhã</dt><dd style="margin: 4px 0 0; color: #5C675F">[INCLUSO? HORÁRIO]</dd></div>
+<div><dt style="font-weight: 600">Política de crianças</dt><dd style="margin: 4px 0 0; color: #5C675F">[A DEFINIR COM O CLIENTE]</dd></div>
+<div><dt style="font-weight: 600">Cancelamento</dt><dd style="margin: 4px 0 0; color: #5C675F">[A DEFINIR COM O CLIENTE]</dd></div>
+<div><dt style="font-weight: 600">Formas de pagamento</dt><dd style="margin: 4px 0 0; color: #5C675F">[PIX, CARTÃO…]</dd></div>
+</dl>
+<p style="margin: 0; font-size: 13px; color: #5C675F">Condições preenchidas com dados reais na personalização para o cliente.</p>
+</div>
+</section>
+
+<section id="contato" style="background: #EADFCB">
+<div style="max-width: 1280px; margin: 0 auto; padding: 120px 28px; display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 56px; align-items: center">
+<img loading="lazy" decoding="async" src="assets/images/mapa.svg" alt="Mapa ilustrativo do litoral norte de Alagoas, de Maceió a Maragogi pela AL-101, com a Pousada Maré Dourada marcada em São Miguel dos Milagres" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 4px">
+<div class="md-rv" style="display: flex; flex-direction: column; gap: 20px">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.28em; color: #8A6D2B">LOCALIZAÇÃO E CONTATO</p>
+<h2 style="margin: 0; font-size: clamp(38px, 4vw, 52px); line-height: 1.05; color: #1F3B2D">Estamos esperando por você.</h2>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #45524A">Endereço demonstrativo · São Miguel dos Milagres, Alagoas</p>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #45524A">WhatsApp [NÚMERO] · [E-MAIL]</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="https://www.google.com/maps/search/?api=1&amp;query=S%C3%A3o%20Miguel%20dos%20Milagres%20AL" target="_blank" rel="noopener" style="background: #1F3B2D; color: #FFFFFF; text-decoration: none; padding: 15px 22px; border-radius: 3px; font-weight: 600; font-size: 14px">Abrir rota no Google Maps</a>
+<a href="#contato" style="border: 1px solid #1F3B2D; color: #1F3B2D; text-decoration: none; padding: 14px 22px; border-radius: 3px; font-weight: 600; font-size: 14px">Instagram [@PERFIL]</a>
+</div>
+</div>
+</div>
+</section>
+
+<section style="position: relative; height: 620px; overflow: hidden; background: #1F3B2D; display: flex; align-items: center; justify-content: center; text-align: center">
+<img loading="lazy" decoding="async" src="assets/images/encerramento-por-do-sol.jpg" alt="Pôr do sol sobre o mar, com o sol tocando o horizonte entre nuvens alaranjadas" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 35%">
+<div aria-hidden="true" style="position: absolute; inset: 0; background: rgba(14,28,20,0.5)"></div>
+<div class="md-rv" style="position: relative; padding: 0 28px; color: #FFFFFF; display: flex; flex-direction: column; gap: 20px; align-items: center; max-width: 820px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.32em; color: #E9D29A">POUSADA MARÉ DOURADA</p>
+<h2 style="margin: 0; font-size: clamp(40px, 5vw, 72px); line-height: 1.04">O seu próximo destino pode ser inesquecível.</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #E8EFEA">Deixe a rotina para trás. O litoral de Alagoas espera por você.</p>
+<a href="https://wa.me/?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20disponibilidade%20na%20Pousada%20Mar%C3%A9%20Dourada." target="_blank" rel="noopener" style="background: #D4AF5A; color: #14261B; text-decoration: none; padding: 18px 34px; border-radius: 3px; font-weight: 600; font-size: 14px; letter-spacing: 0.14em">FAÇA SUA RESERVA</a>
+<p style="margin: 0; font-size: 13px; letter-spacing: 0.2em; color: #CFE0D4">SÃO MIGUEL DOS MILAGRES · ALAGOAS</p>
+</div>
+</section>
+
+<footer style="background: #14261B; color: #CFE0D4">
+<div style="max-width: 1280px; margin: 0 auto; padding: 48px 28px 32px; display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px; align-items: center">
+<span style="font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 22px; letter-spacing: 0.22em; color: #FFFFFF">MARÉ DOURADA</span>
+<nav style="display: flex; flex-wrap: wrap; gap: 22px; font-size: 14px">
+<a href="#acomodacoes" style="color: #CFE0D4">Acomodações</a>
+<a href="#experiencias" style="color: #CFE0D4">Experiências</a>
+<a href="#tarifas" style="color: #CFE0D4">Tarifas</a>
+<a href="#contato" style="color: #CFE0D4">Contato</a>
+</nav>
+</div>
+<div style="border-top: 1px solid #2C4F3D; padding-top: 20px; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 48px; font-size: 13px; text-align: center">
+<span>Pousada fictícia · projeto demonstrativo · CNPJ [DO CLIENTE]</span>
+<span>Desenvolvido por <a href="https://www.evluxdigital.com.br" target="_blank" rel="noopener" style="color: #E9D29A; font-weight: 600">EVLux Digital</a></span>
+</div>
+</div>
+</footer>
+
+<a href="https://wa.me/?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20disponibilidade%20na%20Pousada%20Mar%C3%A9%20Dourada." target="_blank" rel="noopener" aria-label="Reservar pelo WhatsApp" class="md-wa" style="position: fixed; right: 24px; bottom: 24px; z-index: 55; display: flex; align-items: center; gap: 12px; padding: 7px 22px 7px 7px; border-radius: 999px; background: #1F3B2D; color: #FFFFFF; text-decoration: none; border: 1px solid rgba(212,175,90,0.55); box-shadow: 0 12px 28px rgba(14,28,20,0.3)">
+<span style="position: relative; width: 46px; height: 46px; border-radius: 999px; background: #25D366; display: flex; align-items: center; justify-content: center; flex-shrink: 0">
+<span class="md-wa-ping" aria-hidden="true" style="position: absolute; inset: 0; border-radius: 999px; background: #25D366"></span>
+<svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" style="position: relative"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20l1.3-5.1A8.4 8.4 0 1 1 21 11.5z" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linejoin="round"></path><path d="M9.4 8.4c.2-.3.5-.4.8-.3l.9.3c.3.1.4.4.3.7l-.4 1c.5 1 1.3 1.8 2.3 2.3l1-.4c.3-.1.6 0 .7.3l.3.9c.1.3 0 .6-.3.8-.6.4-1.4.5-2.1.2-1.8-.7-3.2-2.1-3.9-3.9-.3-.7-.2-1.5.4-1.9z" fill="#FFFFFF"></path></svg>
+</span>
+<span class="md-wa-label" style="display: flex; flex-direction: column; gap: 2px; line-height: 1.15">
+<span style="font-size: 10px; font-weight: 600; letter-spacing: 0.2em; color: #E9D29A">RESERVAS</span>
+<span style="font-size: 15px; font-weight: 600">Fale no WhatsApp</span>
+</span>
+</a>
+
+<div id="md-modal" hidden style="position: fixed; inset: 0; z-index: 80; background: rgba(14,28,20,0.7); align-items: center; justify-content: center; padding: 20px">
+<div role="dialog" aria-modal="true" aria-labelledby="md-modal-title" style="background: #FAF7F2; border-radius: 4px; max-width: 560px; width: 100%; max-height: 90vh; overflow-y: auto; padding: 36px; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px; position: relative">
+<button type="button" data-close aria-label="Fechar" style="position: absolute; top: 12px; right: 12px; width: 44px; height: 44px; border: none; background: none; cursor: pointer; color: #1E2B24">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.28em; color: #8A6D2B">ACOMODAÇÃO</p>
+<h3 id="md-modal-title" style="margin: 0; font-size: 40px; color: #1F3B2D"></h3>
+<p id="md-modal-text" style="margin: 0; font-size: 16px; line-height: 1.6; color: #45524A"></p>
+<ul id="md-modal-list" style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 6px; font-size: 15px; color: #1E2B24"></ul>
+<p id="md-modal-price" style="margin: 0; font-size: 22px; font-weight: 600"></p>
+<p style="margin: 0; font-size: 13px; color: #5C675F">Valores e comodidades ilustrativos. Galeria de fotos da suíte na versão final.</p>
+<a id="md-modal-wa" href="#" target="_blank" rel="noopener" style="align-self: flex-start; background: #D4AF5A; color: #14261B; text-decoration: none; padding: 15px 24px; border-radius: 3px; font-weight: 600; font-size: 14px">Consultar disponibilidade</a>
+</div>
+</div>
+
+</div>
+<script>
+const SUITES = {"standard": {"name": "Suíte Standard", "text": "Conforto e simplicidade elegante.", "amenities": ["Até 2 hóspedes", "Cama de casal", "Ar-condicionado", "Wi-Fi"], "price": "a partir de R$ 220 /diária", "wa": "https://wa.me/?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20disponibilidade%20na%20Pousada%20Mar%C3%A9%20Dourada%20%E2%80%94%20Su%C3%ADte%20Standard."}, "premium": {"name": "Suíte Premium", "text": "Mais espaço e vista privilegiada.", "amenities": ["Até 3 hóspedes", "Cama queen", "Varanda com rede", "Frigobar"], "price": "a partir de R$ 320 /diária", "wa": "https://wa.me/?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20disponibilidade%20na%20Pousada%20Mar%C3%A9%20Dourada%20%E2%80%94%20Su%C3%ADte%20Premium."}, "familia": {"name": "Suíte Família", "text": "Conforto para viajar em família.", "amenities": ["Até 4 hóspedes", "Dois ambientes", "Ar-condicionado", "Frigobar"], "price": "a partir de R$ 420 /diária", "wa": "https://wa.me/?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20disponibilidade%20na%20Pousada%20Mar%C3%A9%20Dourada%20%E2%80%94%20Su%C3%ADte%20Fam%C3%ADlia."}, "vistamar": {"name": "Suíte Vista Mar", "text": "Uma experiência especial a dois.", "amenities": ["Até 2 hóspedes", "Frente para o mar", "Banheira", "Varanda privativa"], "price": "Sob consulta", "wa": "https://wa.me/?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20disponibilidade%20na%20Pousada%20Mar%C3%A9%20Dourada%20%E2%80%94%20Su%C3%ADte%20Vista%20Mar."}};
+
+(function () {
+  var bar = document.getElementById('md-progress');
+  var nav = document.getElementById('md-nav');
+  var ticking = false;
+  function update() {
+    var y = window.scrollY || 0;
+    var max = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+    bar.style.width = Math.min(100, (y / max) * 100) + '%';
+    nav.style.background = y > 80 ? '#1F3B2D' : 'transparent';
+    ticking = false;
+  }
+  window.addEventListener('scroll', function () {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }, { passive: true });
+  update();
+
+  var modal = document.getElementById('md-modal');
+  var lastFocus = null;
+  function open(key) {
+    var s = SUITES[key]; if (!s) return;
+    document.getElementById('md-modal-title').textContent = s.name;
+    document.getElementById('md-modal-text').textContent = s.text;
+    document.getElementById('md-modal-price').textContent = s.price;
+    document.getElementById('md-modal-wa').href = s.wa;
+    var list = document.getElementById('md-modal-list');
+    list.innerHTML = '';
+    s.amenities.forEach(function (a) { var li = document.createElement('li'); li.textContent = a; list.appendChild(li); });
+    lastFocus = document.activeElement;
+    modal.hidden = false;
+    document.body.style.overflow = 'hidden';
+    modal.querySelector('[data-close]').focus();
+  }
+  function close() {
+    modal.hidden = true;
+    document.body.style.overflow = '';
+    if (lastFocus) lastFocus.focus();
+  }
+  document.querySelectorAll('[data-suite]').forEach(function (b) {
+    b.addEventListener('click', function () { open(b.getAttribute('data-suite')); });
+  });
+  modal.addEventListener('click', function (e) { if (e.target === modal || e.target.closest('[data-close]')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !modal.hidden) close(); });
+})();
+</script>
+</body>
+</html>
